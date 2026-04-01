@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты | Консьерж-сервис в Польше</title>
+    <meta
+      name="description"
+      content="Связь через Telegram, WhatsApp и форму заявки для сопровождения в Польше."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="contacts">
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container">
+          <a class="brand" href="index.html">
+            <img class="brand-logo" src="logo-mark.svg" alt="Логотип консьерж-сервиса" />
+            <span class="brand-copy">
+              <span class="brand-mark">Частный офис</span>
+              <span class="brand-name">Консьерж-сервис в Польше</span>
+            </span>
+          </a>
+          <div class="nav-wrap">
+            <nav class="nav-menu">
+              <a class="nav-link" href="index.html">Главная</a>
+              <a class="nav-link" href="services.html">Направления</a>
+              <a class="nav-link" href="packages.html">Пакеты</a>
+              <a class="nav-link" href="about.html">Обо мне</a>
+              <a class="nav-link is-active" href="contacts.html">Контакты</a>
+            </nav>
+            <div class="nav-actions">
+              <a class="btn btn-secondary" data-telegram-link href="#contact-form">Telegram</a>
+              <a class="btn btn-primary" href="#contact-form">Консультация</a>
+            </div>
+            <button class="nav-toggle" type="button" aria-label="Открыть меню"><span></span></button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-intro">
+          <div class="container">
+            <span class="eyebrow">Контакт</span>
+            <h1>Быстрый переход в диалог без лишних шагов</h1>
+            <p>
+              Эта страница должна переводить человека в сообщение или заявку максимально
+              быстро и спокойно, не перегружая его текстом.
+            </p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container contact-grid">
+            <div class="panel">
+              <span class="badge">Прямые каналы связи</span>
+              <h2>Выберите удобный формат и свяжитесь сразу</h2>
+              <div class="contact-links">
+                <a class="contact-pill" data-telegram-link href="#contact-form">
+                  <div>
+                    <strong>Telegram</strong>
+                    <p class="small-note" data-telegram-label>@your_telegram</p>
+                  </div>
+                  <span>Перейти</span>
+                </a>
+                <a class="contact-pill" data-whatsapp-link href="#contact-form">
+                  <div>
+                    <strong>WhatsApp</strong>
+                    <p class="small-note" data-whatsapp-label>+48 000 000 000</p>
+                  </div>
+                  <span>Перейти</span>
+                </a>
+                <a class="contact-pill" data-email-link href="mailto:hello@example.com">
+                  <div>
+                    <strong>Email</strong>
+                    <p class="small-note" data-email-label>hello@example.com</p>
+                  </div>
+                  <span>Написать</span>
+                </a>
+              </div>
+              <div class="divider-line"></div>
+              <p class="small-note">
+                Все формы уже подготовлены к передаче данных в CRM: имя, контакт, услуга,
+                источник и страница заявки.
+              </p>
+            </div>
+
+            <div class="form-card" id="contact-form">
+              <span class="badge">Форма заявки</span>
+              <h3>Разобрать мою ситуацию</h3>
+              <p>После заявки вы получите понятный следующий шаг, а не общие советы без структуры.</p>
+              <form class="lead-form" data-service="Контакты">
+                <input type="hidden" name="package" value="" />
+                <input type="hidden" name="service" value="Контакты" />
+                <input type="hidden" name="source" value="" />
+                <div class="field">
+                  <label for="contact-name">Имя</label>
+                  <input id="contact-name" name="name" type="text" placeholder="Ваше имя" />
+                </div>
+                <div class="field">
+                  <label for="contact-contact">Контакт</label>
+                  <input id="contact-contact" name="contact" type="text" placeholder="Telegram, WhatsApp или телефон" />
+                </div>
+                <div class="field">
+                  <label for="contact-service">Что вас интересует</label>
+                  <select id="contact-service" name="note">
+                    <option value="Легализация">Легализация</option>
+                    <option value="Старт в Польше">Старт в Польше</option>
+                    <option value="Бизнес под ключ">Бизнес под ключ</option>
+                    <option value="Авто под ключ">Авто под ключ</option>
+                    <option value="Другое">Другое</option>
+                  </select>
+                </div>
+                <button class="btn btn-primary" type="submit">Получить консультацию</button>
+                <div class="form-status" aria-live="polite"></div>
+                <p class="microcopy">Оставляя заявку, вы получаете разбор ситуации, план действий и рекомендацию без лишних услуг.</p>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container faq-grid">
+            <article class="card">
+              <span class="badge">FAQ</span>
+              <h3>Можно ли прийти только с одним вопросом?</h3>
+              <p>Да. Но чаще всего мы помогаем увидеть более сильное системное решение через пакет.</p>
+            </article>
+            <article class="card">
+              <span class="badge">FAQ</span>
+              <h3>Как фиксируется заявка?</h3>
+              <p>Форма уже собирает имя, контакт, направление, источник и страницу. Остаётся только подключить CRM webhook.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-box">
+            <div>
+              <strong>Консьерж-сервис в Польше</strong>
+              <p class="small-note">Одна сильная страница для быстрого перехода к диалогу и заявке.</p>
+            </div>
+            <nav class="footer-nav">
+              <a href="index.html">Главная</a>
+              <a href="services.html">Направления</a>
+              <a href="packages.html">Пакеты</a>
+              <a href="about.html">Обо мне</a>
+            </nav>
+          </div>
+        </div>
+      </footer>
+
+      <div class="floating-bar">
+        <a class="floating-link is-primary" href="#contact-form" aria-label="Оставить заявку">Оставить заявку</a>
+        <a class="floating-link" data-telegram-link href="#contact-form" aria-label="Telegram">Telegram</a>
+        <a class="floating-link" data-whatsapp-link href="#contact-form" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+
+    <script src="site-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
