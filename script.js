@@ -152,6 +152,7 @@ leadForms.forEach((form) => {
     const lead = {
       name: String(formData.get("name") || "").trim(),
       contact: String(formData.get("contact") || "").trim(),
+      email: String(formData.get("email") || "").trim(),
       package: String(formData.get("package") || "").trim(),
       service: String(formData.get("service") || "").trim(),
       source: String(formData.get("source") || "").trim() || collectSource(),
@@ -161,7 +162,7 @@ leadForms.forEach((form) => {
     };
 
     if (!lead.name || !lead.contact) {
-      status.textContent = "Заполните имя и контакт, чтобы мы могли связаться с вами.";
+      status.textContent = "Ошибка. Заполните имя и телефон.";
       status.dataset.state = "error";
       return;
     }
@@ -187,13 +188,10 @@ leadForms.forEach((form) => {
       }
 
       status.dataset.state = "success";
-      status.textContent =
-        result.mode === "crm"
-          ? "Заявка отправлена. Мы свяжемся с вами в ближайшее время."
-          : "Форма готова. Пока CRM не подключена, заявка сохранена локально для теста.";
+      status.textContent = "Заявка принята. Мы свяжемся с вами";
     } catch (error) {
       status.dataset.state = "error";
-      status.textContent = "Не удалось отправить заявку. Напишите нам в Telegram или WhatsApp.";
+      status.textContent = "Ошибка. Попробуйте снова";
     } finally {
       submitButton.disabled = false;
     }

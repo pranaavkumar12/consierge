@@ -1,5 +1,5 @@
 window.SITE_CONFIG = {
-  brandName: "Concierge Service Poland",
+  brandName: "NATALIE Private Office",
   telegramUsername: "your_telegram",
   whatsappNumber: "48000000000",
   crmWebhookUrl: "",
